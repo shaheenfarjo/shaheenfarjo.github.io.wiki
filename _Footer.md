@@ -1,0 +1,1 @@
+Copyright &copy; 2020, Shaheen Farjo. All Rights Reserved.
